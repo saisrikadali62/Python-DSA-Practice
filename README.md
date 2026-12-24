@@ -1,6 +1,3 @@
-# Python-DSA-Practice
-Daily Python and DSA practice problems
-
 # Python DSA Practice 🚀
 
 Welcome to my Python and Data Structures & Algorithms (DSA) learning journey!
