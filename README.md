@@ -27,6 +27,33 @@ target = "a"
 3
 ```
 
+### Day 02 – Reverse a String
+
+**Problem:** Reverse a String
+
+**Concepts Learned:**
+- String Indexing
+- `len()` Function
+- `range()` Function
+- Reverse Traversal
+- For Loop
+
+**Example:**
+
+```python
+word = "python"
+```
+
+**Output:**
+
+```text
+nohtyp
+```
+
+**Approaches Used:**
+- String Slicing (`[::-1]`)
+- For Loop with Reverse Traversal
+
 ## Learning Goals
 - Strengthen Python fundamentals.
 - Learn DSA concepts from basics to advanced.
